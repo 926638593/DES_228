@@ -1,0 +1,82 @@
+/* the * indicates universal styles, we will get into that later in the semester
+for now, you can leave these alone */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+	background-color: #ffffff;
+	color: #000000;
+	font-family: "futura-pt", sans-serif;
+}
+
+section {
+	/*7. the section is yet another opportunity to set up a flex-container, let's do that.  */
+	/* 8. let's also set a right and left margin */
+
+	display: flex;
+	flex-direction: column;
+	flex-wrap: nowrap;
+	justify-content: space-around;
+	width: 100%;
+	/* padding-left: 2%; */
+	/* padding-right: 2%; */
+	/* margin-left: 2.5%; */
+	/* margin-right: 2.5%; */
+
+}
+
+section a {
+	text-decoration: none;
+	color: #ff7700;
+	transition-duration: 100ms;
+}
+
+section a:hover {
+	text-decoration: none;
+	background-color: #ff7700;
+	transition-duration: 100ms;
+	transition-delay: 10ms;
+	color: #ffffff;
+}
+
+article {
+	/* border: 1px dashed yellow; */
+	/* border is just to show space, be sure to delete it when complete */
+/*  9. let's set a width - remember that it will be a percentage of the parent container */
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	width: auto;
+	padding: 2% 2% 2% 2%;
+	/* padding-inline: 20%; */
+	justify-content: space-around;
+}
+
+article h3 {
+	width: 15%;
+	flex-wrap: wrap;
+	overflow: visible;
+	align-self: center;
+}
+
+article p {
+	width: 30%;
+	flex-wrap: wrap;
+	overflow: hidden;
+	align-self: center;
+}
+
+article a {
+
+}
+
+.thumbnail:hover {
+	opacity: 50%;
+	transition-delay: 10ms;
+	background-color: transparent;
+
+}
