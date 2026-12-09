@@ -33,12 +33,40 @@ img {
 }
 
 #checkpointThree {
-    width: 50%;
+    width: 100%;
     align-self: center;
+    padding-top: 2%;
+    padding-bottom: 4%;
 }
 
+#selfEval {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    flex-wrap: wrap;    
+}
 
-@media screen and (max-width: 600px) {
+#selfEval h3 {
+    display: flex;
+    width: 40%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    padding-inline: 2%;
+    align-self: center;
+    justify-content: flex-end;
+    text-transform: uppercase;
+    text-align: right;
+}
+
+#selfEval p {
+    display: flex;
+    width: 60%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    /* min-width: 40%; */
+}
+
+@media screen and (max-width: 900px) {
 
     article {
         flex-direction: column;
@@ -49,6 +77,22 @@ img {
         /* padding-inline: unset; */
         padding-top: 4%;
         padding-bottom: 8%;
+    }
+
+    #selfEval {
+        flex-direction: column;
+    }
+
+    #selfEval h3 {
+        width: unset;
+        text-align: center;
+    }
+
+    #selfEval p {
+        width: unset;
+        padding-top: unset;
+        padding-bottom: 4%;
+        text-align: justify;
     }
 
 

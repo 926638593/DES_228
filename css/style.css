@@ -115,6 +115,18 @@ nav a:hover {
 	align-items: flex-start;
 }
 
+#about {
+	padding-top: 4%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#about img {
+	padding-bottom: 4%;
+}
+
 .inspo {
 	display: flex;
 	flex-direction: column;
