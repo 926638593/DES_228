@@ -111,6 +111,10 @@ nav a:hover {
 	font-size: 2em;
 }
 
+#inspoBody {
+	align-items: flex-start;
+}
+
 .inspo {
 	display: flex;
 	flex-direction: column;
