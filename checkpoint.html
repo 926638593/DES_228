@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkpoint.css">
+    <title>Checkpoint</title>
+    <link rel="stylesheet" href="https://use.typekit.net/vfd5nfg.css">
+  </head>
+
+  <body>
+  <header id="homeHeader">
+    <a id="title" href="index.html"><h1>caleb strong</h1></a>
+    <nav id="altNav">
+      <a href="index.html">home</a>
+      <a href="about/about.html">about</a>
+      <a href="inspo/inspo.html">inspiration</a>
+      <a href="projects/projects.html">projects</a>
+      <a href="checkpoint.html">checkpoint</a>
+    </nav>
+  </header>
+
+  <h2 class="subheading">checkpoint two</h2>
+    <section id="checkpointSections">
+
+        <article>
+            <img src="img/homepagerework.gif" alt="cursor scrolling past navigation buttons" width="500px">
+            <p><b>Home Page Rework Experiment</b><br>I had a burst of inspiration and created a more interactive navigation system for the homepage. The concept was to have the content on the right half of the screen change as you hover through each of the nav buttons. The experiment died when I realized just how complex it would be to have this level of interactivity and have it scale. I couldn't get the flexboxes to behave and abandoned it.<br><br> I do plan to eventually return to the idea because there's something really nice about it, but I need to learn a bit more javascript to make everything work. </p>
+        </article>
+
+        <article>
+            <img src="img/homepageOld.png" alt="image of old homepage layout" width="500px">
+            <p><b>Return To Form</b><br> I returned to the original concept for homepage and navigation to keep things simpler, but I instead worked to refine it as much as possible. I struggled to get it to appear how I intended (basically two columns where the title and nav align to the left of their respective column). Still struggling with flexbox alignment at this point but it's improving.   </p>
+        </article>
+
+        <article>
+            <img src="img/inspoOld.png" alt="mismatched formatting of text and images of inspiration" width="500px">
+            <p><b>Flexboxing Everything</b><br>Decided to take a break from all the homepage nonsense and work on refining the other pages. The image here shows the inspiration page before getting things into flexboxes - it was a single column with a lot of funky alignment issues. Now the page is aligned in multiple columns that scale as the browser window shrinks/grows.</p>
+        </article>
+
+        <article>
+            <img src="img/projectsOld.png" alt="misaligned images and text boxes on the projects page" width="500px">
+            <p><b>Fixing the Project Page</b><br> Gave the same treatment to the project page, and fixed some issues with highlighting when hovering over the images. Everything seems to be working well here! </p>
+        </article>
+
+        <article>
+            <img src="img/gallery.gif" alt="homepage image opening to full screen when clicked" width="500px">
+            <p><b>Baby's First Javascript</b><br> This was a big project. I put a bunch of my design work and photography on the homepage, and wanted a simple gallery to view them. I initally wasn't going to include the fullscreen on click, but felt that the page was missing interaction as a viewer. I resolved to figure out how to make a fullscreen image pop up on click.<br><br>w3school.com was key here as I don't know any javascript. They had some example code that I used to integrate the basic click-popup and click-close function. I ended up modifying or totally changing a lot of the visual aspects such as formatting, scaling, and animations.<br><br>The biggest functional change I made was how the close function worked. The code was written to use a button to close the popup, but I found it annoying, so I modified the modal to close upon clicking anywhere in the background. </p>
+        </article>
+
+        <article>
+            <img src="img/scroll.gif" alt="sticky header that 'catches' subheadings as it scrolls" width="500px">
+            <p><b>Making the Organization Flow</b><br>I had a time with this.<br><br>Who knew sticky positioning could be so annoying? It took A LOT of trial and error to get this working properly. The header worked fine while sticky, but I also wanted the subheadings to stick underneath the header as you scroll, this way you know what section you're viewing as you move down the page. Had to do some z-index trickery to get this functioning. <br><br> There was also a lot of trial and error regarding the element spacing at different scales. The flexbox heights change as the page width does, so the title kept overlapping the subheading. It seems to be working now but I hope to refine this more in the future. </p>
+        </article>
+
+    </section>
+
+    <h2 class="subheading">checkpoint three</h2>
+    <section id="checkpointThree">
+        
+    </section>
+
+
+
+  </body>

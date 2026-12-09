@@ -27,14 +27,19 @@ body {
 
 /* header styling */
 header {
-	margin-top: 2%;
-	margin-bottom: 4%;
+	z-index: 99;
+	position: sticky;
+	top: 0%;
+	padding-top: 1%;
+	padding-bottom: 2%;
 	/* padding: 1%; */
 	background-color: #ffffff;
-	display: flex;
-	flex-direction: row;
-	flex-wrap: nowrap; /* this wraps for mobile or other formats*/
-	justify-content: space-evenly;
+	column-count: 2;
+	column-gap: 4%;
+	/* display: flex; */
+	/* flex-direction: row; */
+	/* flex-wrap: nowrap; this wraps for mobile or other formats */
+	/* justify-content: flex-start; */
 
 }
 
@@ -47,6 +52,27 @@ header a {
 	text-decoration: initial;
 }
 
+#homeHeader {
+	background-color: unset;
+}
+
+.subheading {
+	position: sticky;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	top: 0px;
+	height: 80px;
+	z-index: 98;
+	/* padding: 4% 0% 1% .25%; */
+	padding: 2px;
+	/* align-items: center; */
+	font-size: 1em;
+	width: 100%;
+	color: #000000;
+	background-color: #ffffff;
+}
+
 
 /* navigation styling */
 nav {
@@ -54,16 +80,15 @@ nav {
 	flex-direction: row;
 	flex-wrap: nowrap;
 	justify-content: flex-end;
-	align-items: center;
-	width: 40%;
-	margin-top: auto;
-	margin-bottom: auto;
-	margin-inline-start: auto;
+	/* width: 40%; */
+	/* margin-top: auto; */
+	/* margin-bottom: auto; */
+	/* margin-inline-start: auto; */
 	font-size: 1.125em;
 }
 
 nav a {
-	padding: 1%;
+	padding: 2%;
 	text-decoration: none;
 	color: #ff7700;
 	/* text-shadow: 1px 1px #0d0d0d; */
@@ -110,34 +135,152 @@ nav a:hover {
 	/* padding: 5%; */
 }
 
+.gallery {
+	/* padding: 5%; */
+
+/* 	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	width: 100%;
+	justify-content: space-between; */
+	column-count: 2;
+	column-gap: 4%;
+
+}
+
+.gallery img {
+	width: 100%;
+	height: auto;
+	padding-bottom: 10%;
+	/* align-self: flex-start; */
+	transition-duration: 150ms;
+	transition-delay: 10ms;
+}
+
+.gallery img:hover {
+	filter: brightness(75%);
+	filter: contrast(75%);
+	cursor: pointer;
+}
+
+/* Modal (background) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.734);
+  backdrop-filter: saturate(0%);
+  align-items: center;
+  justify-content: center;
+  /* transition: opacity 0.5s ease; */
+  animation: fadeOut 0.4s ease;
+}
+
+/* Modal content (image) */
+.modal-content {
+  position: relative;
+  z-index: 101;
+  width: auto;
+  height: auto;
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 5px;
+  overflow: hidden;
+  animation: fadeIn 0.25s ease;
+}
+
+.modal-content:hover {
+	cursor: default;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0%;}
+  to {opacity: 100%;}
+}
+
+@keyframes fadeOut {
+  from {opacity: 100%;}
+  to {opacity: 0%;}
+}
+
+.modal.show {
+  display: flex;
+  opacity: 1;
+  animation: fadeIn 0.25s ease;
+}
+
+.modal.show:hover {
+	cursor: pointer;
+}
+
+/* Modal Content Caption */
+.caption {
+  position: absolute;
+  /* padding-top: 4%; */
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  color: #000000;
+  font-size: 1.125em;
+}
+
+
+
 /* -------- media queries --------- */
 /* aka breakpoints, "when the screen gets to this specified size then it should activate new css" */
 
 @media screen and (max-width: 600px) {
 
-	body {
+/* 	body {
 		flex-direction: column;
 	}
-
+ */
 	header {
-		flex-direction: column;
-		justify-content: flex-start;
+		/* flex-direction: column; */
+		/* justify-content: center; */
+		/* align-self: center; */
 		/* align-items: stretch; */
+		padding-top: 2%;
+		column-count: 1;
+		background-color: #ffffff;
 	}
 
 	header a {
-		/* justify-content: center; */
-		align-self: center;
+		justify-content: center;
+		/* align-self: center; */
+	}
+
+	#homeHeader {
+		background-color:#ffffff;
 	}
 
 	nav {
-		padding: 2%;
+		/* padding-top: 1%; */
 		align-self: center;
 		/* flex-grow: 0; */
 		/* flex-shrink: 1; */
-		width: 100%;
-		justify-content: center;
-		margin-inline-start: unset;
+		/* width: 100%; */
+		/* justify-content: center; */
+		/* margin-inline-start: unset; */
+	}
+
+	nav a {
+		/* justify-content: center; */
+	}
+
+	.gallery {
+		column-count: 1;
+	}
+
+	.subheading {
+		align-items: center;
+		height: 60px;
+		background-color: unset;
+		position: unset;
 	}
 }
 
@@ -171,6 +314,10 @@ nav a:hover {
 	width: 50%;
 	align-self: center;
 	/* padding: 5%; */
+}
+
+.gallery {
+	column-count: 3;
 }
 
 }

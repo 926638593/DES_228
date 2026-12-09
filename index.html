@@ -10,17 +10,266 @@
 
 
 <body>
-  <header>
+  <header id="homeHeader">
     <a id="title" href="index.html"><h1>caleb strong</h1></a>
     <nav id="altNav">
       <a href="index.html">home</a>
       <a href="about/about.html">about</a>
       <a href="inspo/inspo.html">inspiration</a>
-      <a href="hierarchy/hierarchy.html">hierarchy</a>
       <a href="projects/projects.html">projects</a>
+      <a href="checkpoint.html">checkpoint</a>
     </nav>
   </header>
-<p></p>
+
+<!-- credit to w3schools for code regarding modals/popups here -->
+<!-- Design Gallery -->
+ <h2 class="subheading">illustration & design</h2>
+  <div id="design" class="gallery">
+    <img src="img/design/Posteredit.jpg" alt="Psychedelic purple and yellow concert poster" onclick="openModal('modal1', 'Project 4')">
+    <img src="img/design/October 2024 Event Flyer (12 x 18).jpg" alt="Minimalistic event calandar with an illustration of a singer and a snake" onclick="openModal('modal2', 'October 2024 Events Poster')">
+    <img src="img/design/11.06.24 Whiskey & Cigar Night Vertical.jpg" alt="Event poster with red text over a b&w hand and cigar" onclick="openModal('modal3', 'Whiskey & Cigar Poster')">
+    <img src="img/design/Vinyl Night Poster Inverted.jpg" alt="minimalistic event poster with an illustration of a spinning record" onclick="openModal('modal4', 'Vinyl Night Poster')">
+    <img src="img/design/May Events Flyer Final v2.jpg" alt="Floral art nouveu event calandar" onclick="openModal('modal5', 'May 2024 Events Poster')">
+    <img src="img/design/July Event Flyer (Insta Story).jpg" alt="Event calandar bordered by colorful minimalistic fish and patterns" onclick="openModal('modal6', 'July 2024 Event Poster')">
+    <img src="img/design/Trivia Night Poster-80.jpg" alt="Simple poster advertising trivia event" onclick="openModal('modal7', 'Trivia Night Poster')">
+    <img src="img/design/Fog City Swampers Poster v2.jpg" alt="Concert poster featuring illustrated face surrounded by clouds" onclick="openModal('modal8', 'Fog City Swampers')">
+    <img src="img/design/10.06.24 BBQ & Brews Instagram.jpg" alt="BBQ event advertisement with an image of an old fashioned library" onclick="openModal('modal9', 'BBQ & Brews')">
+    <img src="img/design/Salsa Night Poster Tall.jpg" alt="Minimalistic Salsa event poster with two dancers" onclick="openModal('modal10', 'Salsa Night Poster')">
+    <img src="img/design/Homeschool Prom Poster.jpg" alt="Orange, blue, and green prom poster with disco balls" onclick="openModal('modal11', 'Homeschool Prom Poster')">
+    <img src="img/design/June Event Flyer Final.jpg" alt="Event calandar with painted fish with a long rainbow tail" onclick="openModal('modal12', 'June 2024 Events Poster')">
+    <!-- <img src="img/design/10.03.24 LOLs At The Library Vertical.jpg" alt="" onclick="openModal('modal13', 'Standup Comedy Poster')"> -->
+  </div>
+
+  <!-- Design Gallery Modal Popups -->
+  <section id="designModal">
+    <div id="modal1" class="modal">
+    <span class="modal show" onclick="closeModal('modal1')"></span>
+    <img src="img/design/Posteredit.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal2" class="modal">
+    <span class="modal show" onclick="closeModal('modal2')"></span>
+    <img src="img/design/October 2024 Event Flyer (12 x 18).jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal3" class="modal">
+    <span class="modal show" onclick="closeModal('modal3')"></span>
+    <img src="img/design/11.06.24 Whiskey & Cigar Night Vertical.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal4" class="modal">
+    <span class="modal show" onclick="closeModal('modal4')"></span>
+    <img src="img/design/Vinyl Night Poster Inverted.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal5" class="modal">
+    <span class="modal show" onclick="closeModal('modal5')"></span>
+    <img src="img/design/May Events Flyer Final v2.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal6" class="modal">
+    <span class="modal show" onclick="closeModal('modal6')"></span>
+    <img src="img/design/July Event Flyer (Insta Story).jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal7" class="modal">
+    <span class="modal show" onclick="closeModal('modal7')"></span>
+    <img src="img/design/Trivia Night Poster-80.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal8" class="modal">
+    <span class="modal show" onclick="closeModal('modal8')"></span>
+    <img src="img/design/Fog City Swampers Poster v2.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal9" class="modal">
+    <span class="modal show" onclick="closeModal('modal9')"></span>
+    <img src="img/design/10.06.24 BBQ & Brews Instagram.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal10" class="modal">
+    <span class="modal show" onclick="closeModal('modal10')"></span>
+    <img src="img/design/Salsa Night Poster Tall.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal11" class="modal">
+    <span class="modal show" onclick="closeModal('modal11')"></span>
+    <img src="img/design/Homeschool Prom Poster.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal12" class="modal">
+    <span class="modal show" onclick="closeModal('modal12')"></span>
+    <img src="img/design/June Event Flyer Final.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal13" class="modal">
+    <span class="modal show" onclick="closeModal('modal13')"></span>
+    <img src="img/design/10.03.24 LOLs At The Library Vertical.jpg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+  </section>
+
+  <!-- Photography Gallery -->
+  <h2 class="subheading">photography</h2>
+  <div id="photography" class="gallery">
+    <img src="img/photography/Washington Trip (4 of 10).jpeg" alt="sunset sky reflects in a puddle on the beach" onclick="openModal('modal14', '')">
+
+    <img src="img/photography/Kayli Portraits 11-29-23 (6 of 12).jpeg" alt="a girl with red hair and plaid skirt stands in an empty field" onclick="openModal('modal15', '')">
+
+    <img src="img/photography/Alaska July 2025 (29 of 32).jpeg" alt="abandoned building hallway" onclick="openModal('modal16', '')">
+
+    <img src="img/photography/Alaska July 2025 (16 of 32).jpeg" alt="a trail winds over a hill in a brushy mountain landscape" onclick="openModal('modal17', '')">
+
+    <img src="img/photography/Alaska July 2025 (30 of 32).jpeg" alt="abandoned shack in an overgrown lot" onclick="openModal('modal18', '')">
+
+    <img src="img/photography/Alaska July 2025 (5 of 32).jpeg" alt="hiking trail with two figures descends a mountainside" onclick="openModal('modal19', '')">
+
+    <img src="img/photography/IMG_3341.jpeg" alt="rock climber perched upon a cliff face" onclick="openModal('modal20', '')">
+
+    <img src="img/photography/Petaluma, Berkeley, & VW Meet 7-23 (15 of 26).jpeg" alt="man sat on the hood of a car in front of two large vintage jets" onclick="openModal('modal21', '')">
+
+    <img src="img/photography/San Francisco August 2025 (4 of 5).jpeg" alt="large terraced homes in on a hillside" onclick="openModal('modal22', '')">
+
+    <img src="img/photography/San Francisco August 2025 (5 of 5).jpeg" alt="A woman descends a staircase on a hill in San Francisco with Alcatraz in the distance." onclick="openModal('modal23', '')">
+
+    <img src="img/photography/Tahoe Trip 2-2-2023 (34 of 36).jpeg" alt="Snowfall on an empty highway winding through a valley" onclick="openModal('modal24', '')">
+
+    <img src="img/photography/Ultramax 400_82-positive.jpeg" alt="a woman standing the empty hall of a commercial building" onclick="openModal('modal25', '')">
+
+    <img src="img/photography/Ultramax 400_99_12-positive.jpeg" alt="a woman in blue sitting on a windswept sand dune by the ocean" onclick="openModal('modal26', '')">
+
+    <img src="img/photography/Washington Trip (10 of 10).jpeg" alt="a man sat by the ocean looking to the distance" onclick="openModal('modal27', '')">
+
+    <img src="img/photography/Washington Trip (6 of 10).jpeg" alt="a figure peers down a highway as a truck rushes past behind" onclick="openModal('modal28', '')">
+
+  </div>
+
+<!-- Photography Gallery Modal Popups -->
+  <section id="photoModal">
+    <div id="modal14" class="modal">
+    <span class="modal show" onclick="closeModal('modal14')"></span>
+    <img src="img/photography/Washington Trip (4 of 10).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal15" class="modal">
+    <span class="modal show" onclick="closeModal('modal15')"></span>
+    <img src="img/photography/Kayli Portraits 11-29-23 (6 of 12).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal16" class="modal">
+    <span class="modal show" onclick="closeModal('modal16')"></span>
+    <img src="img/photography/Alaska July 2025 (29 of 32).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal17" class="modal">
+    <span class="modal show" onclick="closeModal('modal17')"></span>
+    <img src="img/photography/Alaska July 2025 (16 of 32).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal18" class="modal">
+    <span class="modal show" onclick="closeModal('modal18')"></span>
+    <img src="img/photography/Alaska July 2025 (30 of 32).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal19" class="modal">
+    <span class="modal show" onclick="closeModal('modal19')"></span>
+    <img src="img/photography/Alaska July 2025 (5 of 32).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal20" class="modal">
+    <span class="modal show" onclick="closeModal('modal20')"></span>
+    <img src="img/photography/IMG_3341.jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal21" class="modal">
+    <span class="modal show" onclick="closeModal('modal21')"></span>
+    <img src="img/photography/Petaluma, Berkeley, & VW Meet 7-23 (15 of 26).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal22" class="modal">
+    <span class="modal show" onclick="closeModal('modal22')"></span>
+    <img src="img/photography/San Francisco August 2025 (4 of 5).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal23" class="modal">
+    <span class="modal show" onclick="closeModal('modal23')"></span>
+    <img src="img/photography/San Francisco August 2025 (5 of 5).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal24" class="modal">
+    <span class="modal show" onclick="closeModal('modal24')"></span>
+    <img src="img/photography/Tahoe Trip 2-2-2023 (34 of 36).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal25" class="modal">
+    <span class="modal show" onclick="closeModal('modal25')"></span>
+    <img src="img/photography/Ultramax 400_82-positive.jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal26" class="modal">
+    <span class="modal show" onclick="closeModal('modal26')"></span>
+    <img src="img/photography/Ultramax 400_99_12-positive.jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal27" class="modal">
+    <span class="modal show" onclick="closeModal('modal27')"></span>
+    <img src="img/photography/Washington Trip (10 of 10).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+    <div id="modal28" class="modal">
+    <span class="modal show" onclick="closeModal('modal28')"></span>
+    <img src="img/photography/Washington Trip (6 of 10).jpeg" class="modal-content">
+    <div class="caption"></div>
+    </div>
+
+  </section>
+
+  <!-- Modal JS (credit to w3schools for the javascript functions) -->
+  <script>
+    function openModal(modalId, caption) {
+      let modal = document.getElementById(modalId);
+      modal.style.display = "flex";
+      modal.classList.add("show");
+      let message = modal.querySelector(".caption");
+      message.innerText = caption;
+    } 
+
+    function closeModal(modalId) {
+      let modal = document.getElementById(modalId);
+      modal.classList.remove("show");
+      setTimeout(function () {
+        modal.style.display = "none";
+        modal.querySelector(".caption").innerText = "";
+      }, 300);
+    }
+  </script>
 
 
 
