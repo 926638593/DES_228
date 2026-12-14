@@ -25,11 +25,39 @@ article p {
     padding-inline: 2%;
 }
 
+article i {
+    color: rgb(158, 158, 158);
+}
+
+article a {
+    transition-duration: 150ms;
+    text-decoration: unset;
+    color: #ff7700;
+}
+
+article a:hover {
+    color: white;
+    background-color: #ff7700;
+}
+
 img {
     outline: black;
     outline-style: solid;
     outline-width: 2px;
     outline-offset: -2px;
+}
+
+#checkpointOne {
+    /* display: flex; */
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    /* overflow: hidden; */
+    column-gap: 2%;
+}
+
+
+#cssGallery img {
+    width: 100%;
 }
 
 #checkpointThree {
